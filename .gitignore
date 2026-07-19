@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.local
+*.local
+
+# Node
+node_modules/
+dist/
+build/
+.turbo/
+.pnpm-store/
+
+# Harvester runtime output (keep recon/schema, ignore raw dumps & db)
+/apps/harvester/recon/*.png.tmp
+*.sqlite
+*.sqlite-journal
+
+# OS / editor
+.DS_Store
+.vscode/
+*.log
